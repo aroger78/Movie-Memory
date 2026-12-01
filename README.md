@@ -142,7 +142,7 @@ Grounding scores are recorded using the following values:
 
 Abstaining responses are excluded from the grounding rate calculation. Grounding is evaluated separately from title accuracy.
 
-The recorded grounding scores correspond to the saved model responses. If generated responses change when the notebook is rerun, the grounding scores must be reevaluated.
+The manually recorded Qwen-only title accuracy and abstention scores, along with the grounding scores for all generation configurations, correspond to the saved model responses. If generated responses change when the notebook is rerun, these manual scores must be reevaluated.
 
 ## Evaluation Results
 
